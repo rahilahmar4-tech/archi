@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Something Special for Archi 🌸</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <div class="background-glow"></div>
+
+  <header class="hero">
+    <div class="tag">A LITTLE SOMETHING FOR YOU ✨</div>
+    <h1>Hey, Archi! 🌷</h1>
+    <p class="subtitle">Some people make ordinary days feel special.</p>
+    <a href="#messages" class="main-button">Explore Your Surprise ↓</a>
+  </header>
+
+  <section class="intro">
+    <div class="flower">🌸</div>
+    <h2>A Small Corner of Happiness</h2>
+    <p>
+      This little website is made to bring a smile to your face.
+      No special occasion is needed to make someone feel appreciated.
+    </p>
+  </section>
+
+  <section class="music-section">
+    <h2>🎧 A Little Music for You</h2>
+    <p class="music-description">
+      Relax, enjoy the moment, and let the music take you somewhere beautiful.
+    </p>
+
+    <div class="music-player">
+      <div class="music-icon">🎵</div>
+      <h3>Ilahi</h3>
+      <p>Arijit Singh</p>
+
+      <audio id="song" preload="metadata">
+        <source src="./music/ilahi.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+
+      <button id="playBtn" class="play-button">▶ Play Music</button>
+
+      <div class="music-status" id="musicStatus">
+        Press play to start the music.
+      </div>
+
+      <div class="volume-control">
+        <label for="volume">Volume</label>
+        <input type="range" id="volume" min="0" max="1" step="0.05" value="0.7">
+      </div>
+    </div>
+  </section>
+
+  <section id="messages" class="messages-section">
+    <h2>Little Messages for You 💌</h2>
+    <p class="section-subtitle">A few reminders worth keeping.</p>
+
+    <div class="message-grid">
+      <div class="message-card">
+        <span>🌻</span>
+        <h3>Keep Smiling</h3>
+        <p>Your smile can make even a normal day feel brighter.</p>
+      </div>
+
+      <div class="message-card">
+        <span>🌈</span>
+        <h3>Keep Growing</h3>
+        <p>Every little step forward is still progress. Be proud of yourself.</p>
+      </div>
+
+      <div class="message-card">
+        <span>🦋</span>
+        <h3>Be Yourself</h3>
+        <p>Never feel the need to change your personality just to fit in.</p>
+      </div>
+
+      <div class="message-card">
+        <span>⭐</span>
+        <h3>Dream Big</h3>
+        <p>Your future is full of possibilities. Keep believing in yourself.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-section">
+    <div class="quote-mark">“</div>
+    <h2>One Little Thought</h2>
+    <p>
+      Life is a collection of little moments.
+      Make them beautiful, enjoy the journey, and never stop discovering.
+    </p>
+    <span>— A little reminder for Archi 🌷</span>
+  </section>
+
+  <section class="surprise-section">
+    <div class="gift">🎁</div>
+    <h2>One Last Surprise!</h2>
+    <p>There is a little message waiting for you.</p>
+
+    <button id="surpriseBtn" class="main-button">
+      Open Your Surprise 💗
+    </button>
+
+    <div id="surpriseMessage" class="surprise-message hidden">
+      <h3>Hey Archi! 🌸</h3>
+      <p>
+        Always stay happy, keep laughing, and never stop chasing
+        your dreams. May your days be filled with good memories,
+        unexpected happiness, and beautiful opportunities.
+      </p>
+      <p class="final-line">Keep shining. The world needs your sparkle! ✨</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Made with 💗 and a little creativity</p>
+    <p>For Archi 🌷</p>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
